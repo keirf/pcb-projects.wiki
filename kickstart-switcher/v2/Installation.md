@@ -14,7 +14,7 @@ and A600, among others. If compatible, insert the ROM with pin 2 in
 pin 1 of the socket (ie. the lifted pins overhang the socket).
 
 Attach the PC motherboard speaker to pins G and B8 of the
-switcher. Attach A18 of the switcher to the Amiga's reset line. A
+switcher. Attach A8 of the switcher to the Amiga's reset line. A
 jumper wire and probe clip are supplied for this purpose (separately
 if supplied in kit form; soldered together in assembled form).
 
