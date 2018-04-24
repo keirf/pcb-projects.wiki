@@ -33,10 +33,9 @@ White to GND, Black to 5V, Purple to RXD, Blue to TXD.
 
 ![Programming the STM32](kickstart-switcher/v2/assets/20_programming_stm32.jpg)
 
-Download the firmware zip file from [here (Google Drive)](https://drive.google.com/file/d/0B6F45EdkSMp1MV80cnJWRXFXMkk/view). This
-contains a number of HEX programming files, one for each possible
-number of ROM images (2 through 8). On Linux the firmware can now be
-programmed with the stm32flash command-line utility:
+Download the firmware zip file from [here (Google Drive)](https://drive.google.com/file/d/0B6F45EdkSMp1MV80cnJWRXFXMkk/view). On Linux the firmware
+HEX image can now be programmed with the stm32flash command-line
+utility:
 ```
  # unzip kswitch_v2.zip
  # sudo stm32flash -vw kswitch_v2/kswitch.hex /dev/ttyUSB0
