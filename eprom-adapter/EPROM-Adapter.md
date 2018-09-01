@@ -18,6 +18,20 @@ to contemporary DIP-packaged mask ROMs) to 27C4096 pin-out as
 supported by the readily-available and cheap TL866 series of USB
 programmers.
 
+## Components
+
+### Through-Hole
+- 1x DPDT Push switch, 6pin, 7mm x 7mm
+- 1x 48pin ZIF socket
+- 2x 20pin male header pins
+- 3x 3pin male header pins (A18, A19, A20)
+- 3x 2pin header jumpers (for selecting A18, A19, A20)
+
+### SMD
+- 3x 10kohm 0603 resistors (R1, R2, R4)
+- 1x 1kohm 0603 resistor (R3)
+- 1x MMBT3906, SOT23 package (Q1)
+
 ## Assembly
 
 If you received a kit of parts for self assembly, refer to the picture
