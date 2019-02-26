@@ -28,8 +28,8 @@ programmers.
 - 3x 2pin header jumpers (for selecting A18, A19, A20)
 
 ### SMD
-- 3x 10kohm 0603 resistors (R1, R2, R4)
-- 1x 1kohm 0603 resistor (R3)
+- 3x 10kohm 0805 resistors (R1, R2, R4)
+- 1x 1kohm 0805 resistor (R3)
 - 1x MMBT3906, SOT23 package (Q1)
 
 ## Assembly
