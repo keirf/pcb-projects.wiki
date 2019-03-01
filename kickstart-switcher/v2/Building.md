@@ -5,6 +5,7 @@ To build a switcher for A500 or A600 you will need the following parts:
 - PC motherboard speaker/buzzer
 - Hookup wire (kynar or similar)
 - Suitable capacity EPROM: 27C160 (up to 4 images), 27C322 (up to 8 images)
+- Firmware programming file ([Download [Google Drive]][fw])
 
 ## Preparing the PCB
 
@@ -33,9 +34,9 @@ White to GND, Black to 5V, Purple to RXD, Blue to TXD.
 
 ![Programming the STM32](kickstart-switcher/v2/assets/20_programming_stm32.jpg)
 
-Download the firmware zip file from [here (Google Drive)](https://drive.google.com/file/d/0B6F45EdkSMp1MV80cnJWRXFXMkk/view). On Linux the firmware
-HEX image can now be programmed with the stm32flash command-line
-utility:
+Download the firmware zip file from [here [Google Drive]][fw]. On
+Linux the firmware HEX image can now be programmed with the stm32flash
+command-line utility:
 ```
  # unzip kswitch_v2.zip
  # sudo stm32flash -vw kswitch_v2/kswitch.hex /dev/ttyUSB0
@@ -128,3 +129,5 @@ Pre-programmed EPROMs are supplied with tape already installed.
 9. 27C322 only: Connect pin 32 (A20) to B14 on the switcher.
 
 ![Switcher attached to 27C322](kickstart-switcher/v2/assets/36_stm32_attached_27c322.jpg)
+
+[fw]: https://drive.google.com/file/d/0B6F45EdkSMp1MV80cnJWRXFXMkk/view
