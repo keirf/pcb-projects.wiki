@@ -1,11 +1,23 @@
 ## Jumper configuration
 
-The default 3-second delay to switch ROM image can be reduced to 2
-seconds by placing a jumper across pins B3-A15, or increased to 4
-seconds by jumpering B3-B4.
+#### ROM-switching delay
 
-The default speaker volume can be decreased by jumpering B5-B6, or
-increased by jumpering B6-B7.
+- **No jumper (default):** 3 seconds
+- **Jumper A15-B3:** 2 seconds
+- **Jumper B3-B4:** 4 seconds
+
+#### Beeper volume
+
+- **No jumper (default):** Medium volume
+- **Jumper B5-B6:** Low volume
+- **Jumper B6-B7:** High volume
+
+#### Image recall (Remember last-selected ROM across power cycle)
+
+- **No jumper (default):** Disabled
+- **Jumper A9-A10:** Enabled
+
+#### Examples
 
 Below shows how to set the jumpers to reduce the switching delay and
 quieten the speaker.
@@ -16,7 +28,7 @@ And this is how to increase the switching delay and the volume.
 
 ![Jumper setting example 2](kickstart-switcher/v2/assets/43_hookup_long.jpg)
 
-These are just two examples: Volume and delay settings can be adjusted
+These are just two examples: All settings can be adjusted
 independently.
 
 ## Serial configuration
@@ -57,6 +69,7 @@ setup menu. From here you can change:
 2. The physical ROM bank assigned to each image slot (banks 0-7)
 3. Fine-grained control over reset delay (in 20ths of a second)
 4. Fine-grained control over speaker volume
+5. Image-recall default setting
 
 Other options include the ability to save or discard your new
 configuration, and to switch to the MCU's built-in bootloader (for
