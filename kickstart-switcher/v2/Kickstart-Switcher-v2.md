@@ -1,6 +1,6 @@
 # Piggybacked Kickstart Switcher, v2
 
-## Features in v2.5
+## Features in v2.6
 
 - Compatible with A500 (Rev 6+), A500 Plus, A600
 - Long reset (C-A-A) switches between 2-8 Amiga ROM images
