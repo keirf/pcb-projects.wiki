@@ -62,8 +62,10 @@ miniterm utility:
  # sudo miniterm.py /dev/ttyUSB0 115200
  > 1
  > <your number of images>
- > 9
+ > 12
 ```
+Or, while connected to the console, press the reset button to view
+the current configuration and the full range of menu options.
 
 ## Programming the EPROM
 

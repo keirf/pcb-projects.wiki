@@ -67,8 +67,9 @@ button. You will see a welcome text, current configuration, and a
 setup menu. From here you can change:
 1. The number of images to switch between (2-8)
 2. The physical ROM bank assigned to each image slot (banks 0-7)
-3. Fine-grained control over reset delay (in 20ths of a second)
+3. Fine-grained control over reset delay
 4. Fine-grained control over speaker volume
+5. Length of long beep, or disable long beep
 5. Image-recall default setting
 
 Other options include the ability to save or discard your new
