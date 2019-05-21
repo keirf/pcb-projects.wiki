@@ -1,3 +1,4 @@
-- [EPROM Adapter](EPROM-Adapter)
+- [EPROM Adapter, v4](EPROM-Adapter-v4)
+- [EPROM Adapter, v1-3](EPROM-Adapter)
 - [Kickstart Switcher, v1](Kickstart-Switcher-v1)
 - [Kickstart Switcher, v2](Kickstart-Switcher-v2)

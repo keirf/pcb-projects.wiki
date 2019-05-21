@@ -1,4 +1,4 @@
-# 27C322/160/800/400 EPROM Programming Adapter Series
+# 27C322/160/800/400 EPROM Programming Adapter, Versions 1-3
 
 ## Introduction
 
