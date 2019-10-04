@@ -5,13 +5,13 @@ to bend any of the EPROM pins.
 
 The ROM is directly compatible with any single-ROM Amiga with a 42-pin
 ROM socket. In this case insert the ROM with its pin 1 in pin 1 of the
-socket (however since this pin is lifted, it will of course not make
+socket (however since this pin is cut short, it will of course not make
 contact with the socket).
 
 If the Amiga has a 40-pin socket then ensure that pin 31 of the socket
 is connected to VCC. This is true for A500 Rev 6 and later, A500 Plus,
 and A600, among others. If compatible, insert the ROM with pin 2 in
-pin 1 of the socket (ie. the lifted pins overhang the socket).
+pin 1 of the socket (ie. the shortened pins overhang the socket).
 
 Attach the PC motherboard speaker to pins G and B8 of the
 switcher. Attach A8 of the switcher to the Amiga's reset line. A

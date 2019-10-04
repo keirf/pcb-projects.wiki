@@ -127,8 +127,8 @@ cut it off entirely, as it's unused.
 
 ![Modified 27C160 EPROM](kickstart-switcher/v1/assets/15_modified_27c160.jpg)
 
-1. Lift pins 1 (A18) and 42 (A19). Optionally cut them short
-   (but with enough left to solder onto).
+1. Cut pins 1 (A18) and 42 (A19) short,
+   but with enough left to solder onto.
 
 2. Flux pins 1, 22, 31, 42.
 
@@ -151,13 +151,13 @@ Pre-programmed EPROMs are supplied with tape already installed.
 
 The ROM is directly compatible with any single-ROM Amiga with a 42-pin
 ROM socket. In this case insert the ROM with its pin 1 in pin 1 of the
-socket (however since this pin is lifted, it will of course not make
+socket (however since this pin is cut short, it will of course not make
 contact with the socket).
 
 If the Amiga has a 40-pin socket then ensure that pin 31 of the socket
 is connected to VCC. This is true for A500 Rev 6 and later, A500 Plus,
 and A600, among others. If compatible, insert the ROM with pin 2 in
-pin 1 of the socket (ie. the lifted pins overhang the socket).
+pin 1 of the socket (ie. the shortened pins overhang the socket).
 
 Now you must attach P1:Rst of the switcher to the Amiga's reset
 line. A jumper wire and probe clip are supplied for this purpose

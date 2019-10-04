@@ -107,8 +107,8 @@ switcher. The below steps are for a 27C322 device. They also apply to 27C160 but
 
 ![Modified 27C322 EPROM](kickstart-switcher/v2/assets/30_modded_27c322.jpg)
 
-1. Lift pins 1 (A18), 42 (A19), and 32 (A20, 27C322 only). Cut them short
-   (but with enough left to solder onto).
+1. Cut pins 1 (A18), 42 (A19), and 32 (A20, 27C322 only) short,
+   but with enough left to solder onto.
 
 2. Flux pins 1, 22, 31, 32 (27C322 only), and 42.
 
