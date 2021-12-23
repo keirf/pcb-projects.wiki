@@ -1,4 +1,4 @@
-# PCB-Projects: KiCad Designs for Retro Projects
+# PCB Projects: KiCad Designs for Retro Projects
 
 ## Documentation
 
