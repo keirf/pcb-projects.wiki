@@ -132,4 +132,4 @@ Pre-programmed EPROMs are supplied with tape already installed.
 
 ![Switcher attached to 27C322](kickstart-switcher/v2/assets/36_stm32_attached_27c322.jpg)
 
-[fw]: https://drive.google.com/file/d/0B6F45EdkSMp1MV80cnJWRXFXMkk/view
+[fw]: https://drive.google.com/file/d/0B6F45EdkSMp1MV80cnJWRXFXMkk/view?usp=sharing&resourcekey=0-TRdaCxwXcg25BghA6pWuIw
